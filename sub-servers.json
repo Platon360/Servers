@@ -37,13 +37,15 @@
         "settings": {
           "vnext": [
             {
-              "address": "yurpomoshch.webpolka.com",
+              "address": "188.72.112.1",
               "port": 443,
               "users": [
                 {
-                  "id": "29b1b7ca-30ef-499c-b781-c479d676727e",
+                  "id": "7aed584c-aa51-4b29-a095-0b5da784e6ad",
                   "encryption": "none",
-                  "flow": ""
+                  "flow": "",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
@@ -53,22 +55,42 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "yurpomoshch.webpolka.com",
             "alpn": [
               "h2"
             ],
-            "fingerprint": "qq"
+            "echConfigList": "",
+            "fingerprint": "firefox",
+            "mldsa65Verify": "",
+            "pinnedPeerCertSha256": "affb1427815fee170eb450a836aa9512f7a476d8b9796d25f2106e65f3f6e350,d160e2de4e56cb10b66c1cb0adcb79cf93c78dcd9db30c2018220262c04063f9",
+            "publicKey": "",
+            "serverName": "15affcbf2fd52656.topology.gslb.yccdn.ru",
+            "shortId": "",
+            "show": false,
+            "spiderX": "",
+            "verifyPeerCertByName": "a.yccdn.cloud.yandex.net"
           },
           "xhttpSettings": {
-            "mode": "auto",
-            "path": "/api/v1/",
             "extra": {
+              "uplinkHTTPMethod": "GET",
+              "uplinkDataPlacement": "header",
+              "uplinkChunkSize": 16000,
+              "scMaxEachPostBytes": 40000,
+              "scMinPostsIntervalMs": 1,
               "xmux": {
-                "maxConcurrency": 16,
-                "cMaxLifetimeMs": 180000,
-                "cMaxReuseTimes": 0
+                "maxConcurrency": 0,
+                "maxConnections": 2,
+                "cMaxReuseTimes": 0,
+                "hMaxRequestTimes": 200,
+                "hMaxReusableSecs": 600,
+                "hKeepAlivePeriod": 0
               }
-            }
+            },
+            "host": "cdn-px12.whitehost.org",
+            "mode": "packet-up",
+            "path": "/cdnb2/",
+            "scMaxConcurrentPosts": "10",
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30"
           }
         }
       },
@@ -125,13 +147,15 @@
         "settings": {
           "vnext": [
             {
-              "address": "yurpomoshch.webpolka.com",
+              "address": "188.72.112.1",
               "port": 443,
               "users": [
                 {
-                  "id": "29b1b7ca-30ef-499c-b781-c479d676727e",
+                  "id": "7aed584c-aa51-4b29-a095-0b5da784e6ad",
                   "encryption": "none",
-                  "flow": ""
+                  "flow": "",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
@@ -141,22 +165,42 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "yurpomoshch.webpolka.com",
             "alpn": [
               "h2"
             ],
-            "fingerprint": "qq"
+            "echConfigList": "",
+            "fingerprint": "firefox",
+            "mldsa65Verify": "",
+            "pinnedPeerCertSha256": "affb1427815fee170eb450a836aa9512f7a476d8b9796d25f2106e65f3f6e350,d160e2de4e56cb10b66c1cb0adcb79cf93c78dcd9db30c2018220262c04063f9",
+            "publicKey": "",
+            "serverName": "15affcbf2fd52656.topology.gslb.yccdn.ru",
+            "shortId": "",
+            "show": false,
+            "spiderX": "",
+            "verifyPeerCertByName": "a.yccdn.cloud.yandex.net"
           },
           "xhttpSettings": {
-            "mode": "auto",
-            "path": "/api/v1/",
             "extra": {
+              "uplinkHTTPMethod": "GET",
+              "uplinkDataPlacement": "header",
+              "uplinkChunkSize": 16000,
+              "scMaxEachPostBytes": 40000,
+              "scMinPostsIntervalMs": 1,
               "xmux": {
-                "maxConcurrency": 16,
-                "cMaxLifetimeMs": 180000,
-                "cMaxReuseTimes": 0
+                "maxConcurrency": 0,
+                "maxConnections": 2,
+                "cMaxReuseTimes": 0,
+                "hMaxRequestTimes": 200,
+                "hMaxReusableSecs": 600,
+                "hKeepAlivePeriod": 0
               }
-            }
+            },
+            "host": "cdn-px12.whitehost.org",
+            "mode": "packet-up",
+            "path": "/cdnb2/",
+            "scMaxConcurrentPosts": "10",
+            "scMaxEachPostBytes": "1000000",
+            "scMinPostsIntervalMs": "30"
           }
         }
       },
