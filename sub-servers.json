@@ -41,7 +41,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "7aed584c-aa51-4b29-a095-0b5da784e6ad",
+                  "id": "c2fcc6aa-99ae-4825-9af3-e4a8590e6d4f",
                   "encryption": "none",
                   "flow": "",
                   "level": 8,
@@ -85,12 +85,12 @@
                 "hKeepAlivePeriod": 0
               }
             },
-            "host": "cdn-px12.whitehost.org",
+            "host": "cdn-px15.whitehost.org",
             "mode": "packet-up",
             "path": "/cdnb2/",
-            "scMaxConcurrentPosts": "10",
-            "scMaxEachPostBytes": "1000000",
-            "scMinPostsIntervalMs": "30"
+            "scMaxConcurrentPosts": 10,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
           }
         }
       },
@@ -151,7 +151,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "7aed584c-aa51-4b29-a095-0b5da784e6ad",
+                  "id": "c2fcc6aa-99ae-4825-9af3-e4a8590e6d4f",
                   "encryption": "none",
                   "flow": "",
                   "level": 8,
@@ -195,12 +195,12 @@
                 "hKeepAlivePeriod": 0
               }
             },
-            "host": "cdn-px12.whitehost.org",
+            "host": "cdn-px15.whitehost.org",
             "mode": "packet-up",
             "path": "/cdnb2/",
-            "scMaxConcurrentPosts": "10",
-            "scMaxEachPostBytes": "1000000",
-            "scMinPostsIntervalMs": "30"
+            "scMaxConcurrentPosts": 10,
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
           }
         }
       },
